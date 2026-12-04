@@ -52,7 +52,7 @@ dependencies {
     implementation 'javax.validation:validation-api'
     implementation 'org.hibernate.validator:hibernate-validator'
 
-    implementation 'com.google.guava:guava:31.1-jre'
+    implementation 'com.google.guava:guava:33.7.2-jre'
     implementation 'org.apache.commons:commons-pool2:2.11.1'
     implementation 'org.apache.commons:commons-lang3:3.12.0'
 
